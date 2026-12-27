@@ -37,9 +37,14 @@ consistent with c2 > c2′ but proving nothing asymptotic.
   size-50 B2[2] subset of {1,…,1000} (lower-bound witness only); our
   greedy S2(1000) ≥ 45 does not beat it and is included only for the
   sum/difference comparison at equal N.
-- OEIS A399962 is linked from the problem catalog; its definition/terms
-  could not be retrieved on 2026-12-26, so overlap with the sequences
-  above could not be checked directly — this limitation is declared.
+- OEIS A399962 is the sum column S2(N): correction (2026-12-27,
+  after the Erdős Problem a Day review 4qekyp) — A399962 (8 November
+  2026, 66 terms; b-file downloaded and checked term by term on
+  2026-12-27) agrees with every S2(N) value above, so the sum
+  column is known, not new. The earlier statement that A399962
+  could not be retrieved was a search failure, now corrected. The
+  reviewer found no OEIS match for the difference column D2(N)
+  (cited to the review; not independently re-searched here).
   This package is a finite exact table only.
 
 ## Novelty check (2026-12-26)
@@ -48,8 +53,9 @@ Checked before computing: erdosproblems.com/863; erdosproblemaday.com/
 problem/863 (no submission); OEIS keyword search; Zenodo/DataCite and
 web search for Erdős 863 December 2026 claims (Ho note located,
 declared). No earlier exact S2(N)/D2(N) table to N = 40/45 was located
-in those sources, subject to the A399962 limitation above. No priority
-claim is made.
+in those sources, subject to the A399962 limitation above (superseded
+by the 2026-12-27 correction: the sum column is A399962). No
+priority claim is made for the sum column.
 
 ## Method and exactness
 
